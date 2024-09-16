@@ -4,3 +4,12 @@
 当服务器为空时，RAM中不保存任何数据；当第一个玩家加入时，所有合同数据将加载到RAM中。玩家数据在需要时会即时加载，并缓存10分钟。每当涉及到玩家数据或合同的操作时，通过将数据保存在SQL数据库中，然后通过插件消息通知所有服务器更新它们的数据来同步所有服务器。
 关于"is_saved"的技巧是不必要的，因为SQL数据库中的数据始终是最新的。
 （这对于MMOCore不适用）。
+# Statement
+
+> [!CAUTION]  
+> 本分支仅用于个人开发提供学习研究，请勿直接使用任何附件。如出现任何有关源附件问题，本作者概不负责。
+
+---
+
+> [!CAUTION]  
+> This branch is only for personal development, study and research. Please do not use any attachments directly. The author is not responsible for any problems with the source attachments.
